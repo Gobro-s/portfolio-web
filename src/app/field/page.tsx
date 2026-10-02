@@ -117,7 +117,7 @@ export default function FieldPage() {
           href="/"
           className="link-underline font-display mt-12 inline-block text-lg font-bold text-accent"
         >
-          개발 포트폴리오 전체 보기 — 프로젝트 5건 →
+          개발 포트폴리오 전체 보기 — 프로젝트 {projects.length}건 →
         </Link>
       </section>
 

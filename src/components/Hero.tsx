@@ -77,7 +77,7 @@ export default function Hero() {
           style={{ animationDelay: "0.74s" }}
         >
           <a href="#projects" className="link-underline font-display text-lg font-bold">
-            프로젝트 5건 · 왜 만들었는지부터 →
+            프로젝트 {projects.length}건 · 왜 만들었는지부터 →
           </a>
           <p className="font-mono text-[13px] text-foreground-mute">{stackLine(core)}</p>
         </div>
