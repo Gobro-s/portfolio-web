@@ -175,12 +175,15 @@ figcaption {
   background: currentColor;
   transform: scaleX(0);
   transform-origin: right;
-  transition: transform 0.4s cubic-bezier(0.65, 0, 0.35, 1);
+  transition: transform 0.25s cubic-bezier(0.65, 0, 0.35, 1);
 }
 
-.link-underline:hover::after {
-  transform: scaleX(1);
-  transform-origin: left;
+/* 터치에서는 탭이 hover로 남아 밑줄이 붙은 채 고정된다 — 마우스일 때만. */
+@media (hover: hover) and (pointer: fine) {
+  .link-underline:hover::after {
+    transform: scaleX(1);
+    transform-origin: left;
+  }
 }
 
 /* 그림자는 배경 색조를 띤다. 순수 검정 그림자는 종이 위에서 때처럼 보인다. */
@@ -188,8 +191,9 @@ figcaption {
   box-shadow:
     0 1px 2px rgba(36, 30, 24, 0.06),
     0 18px 36px -22px rgba(36, 30, 24, 0.45);
-  transition: box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1),
-    transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  /* Tailwind v4의 hover:-translate-*는 transform이 아니라 translate 속성을 쓴다.
+     transform만 걸어 두면 목록 이미지가 hover에서 전환 없이 튀었다. 그림자는 바뀌지 않으므로 뺐다. */
+  transition: translate 0.25s cubic-bezier(0.23, 1, 0.32, 1);
 }
 
 .no-scrollbar::-webkit-scrollbar {

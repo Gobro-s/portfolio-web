@@ -42,7 +42,7 @@ export default async function ProjectPage({ params }: { params: Params }) {
   const next = projects[(idx + 1) % projects.length];
 
   return (
-    <main>
+    <main id="main">
       <section className="relative border-b border-line wrap pt-24 pb-14 md:pt-32 md:pb-20">
         <Link
           href="/#projects"
@@ -204,7 +204,7 @@ export default async function ProjectPage({ params }: { params: Params }) {
           <p className="label">
             Next project
           </p>
-          <h2 className="font-display link-underline mt-4 inline-block text-3xl font-bold break-keep transition-transform duration-500 group-hover:translate-x-3 sm:text-5xl md:text-7xl">
+          <h2 className="font-display link-underline mt-4 inline-block text-3xl font-bold break-keep transition-transform duration-300 ease-out group-hover:translate-x-3 sm:text-5xl md:text-7xl">
             {next.name}
           </h2>
         </Link>

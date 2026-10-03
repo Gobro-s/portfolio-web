@@ -96,7 +96,7 @@ export default function Highlights({
           type="button"
 
           onClick={() => setShown((n) => n + STEP)}
-          className="label mt-6 w-full rounded-full border border-line py-3 text-[13px] text-foreground-dim  transition-colors hover:border-accent hover:text-accent"
+          className="label mt-6 w-full rounded-full border border-line py-3 text-[13px] text-foreground-dim transition-[color,border-color,scale] duration-150 ease-out hover:border-accent hover:text-accent active:scale-[0.98]"
         >
           + {remaining}개 더 보기
         </button>

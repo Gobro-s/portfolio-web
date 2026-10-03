@@ -156,9 +156,10 @@
 | | 값 |
 |---|---|
 | 진입 리빌 | `reveal-up` 0.9s · `fade-up` 0.75s, `cubic-bezier(.16, 1, .3, 1)` |
-| 링크 밑줄 | `scaleX` 0.4s `cubic-bezier(.65, 0, .35, 1)`, 오른쪽→왼쪽 origin 전환 |
+| 링크 밑줄 | `scaleX` 0.25s `cubic-bezier(.65, 0, .35, 1)`, 오른쪽→왼쪽 origin 전환, `(hover: hover) and (pointer: fine)`에서만 |
+| hover 반응 | 0.2~0.3s `ease-out` — 자주 보는 동작이라 진입 리빌보다 짧게. 누르는 버튼은 `active:scale-[0.98]` |
 | 스크롤 | Lenis |
-| 접근성 | `prefers-reduced-motion`에서 **전부 0.01ms** |
+| 접근성 | `prefers-reduced-motion`에서 CSS는 **전부 0.01ms**, Framer Motion은 `MotionConfig reducedMotion="user"`(이동 제거·페이드 유지) |
 
 - 진입 리빌은 **CSS 애니메이션**이다. JS 엔진의 rAF 경합에 영향받지 않고 마운트 시 항상 재생된다.
 - ⚠️ **Lenis 때문에 `scrollIntoView`·`#anchor`가 안 먹는다.** 브라우저로 확인할 땐 실제 휠 스크롤을 쓸 것.

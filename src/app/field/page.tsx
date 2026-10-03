@@ -24,7 +24,7 @@ export default function FieldPage() {
     .filter((p) => p !== undefined);
 
   return (
-    <main>
+    <main id="main">
       <section className="border-b border-line wrap pt-24 pb-16 md:pt-32 md:pb-20">
         <Link href="/" className="link-underline label">
           ← 개발 포트폴리오

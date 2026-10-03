@@ -3,6 +3,7 @@
 import { useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
 import Lenis from "lenis";
+import { MotionConfig } from "framer-motion";
 
 export default function SmoothScroll({ children }: { children: React.ReactNode }) {
   const lenisRef = useRef<Lenis | null>(null);
@@ -80,5 +81,7 @@ export default function SmoothScroll({ children }: { children: React.ReactNode }
     window.scrollTo(0, 0);
   }, [pathname]);
 
-  return <>{children}</>;
+  // globals.css의 감소 블록은 Framer Motion의 인라인 스타일에 닿지 않는다.
+  // "user"면 동작 줄이기 설정에서 위치 이동만 빼고 투명도 페이드는 남긴다.
+  return <MotionConfig reducedMotion="user">{children}</MotionConfig>;
 }

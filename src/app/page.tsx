@@ -8,7 +8,7 @@ import PrefetchDetailImages from "@/components/PrefetchDetailImages";
 
 export default function Home() {
   return (
-    <main>
+    <main id="main">
       <Hero />
       <ConceptStrip />
       <SkillsSection />

@@ -39,9 +39,11 @@ export const metadata: Metadata = {
     description: siteDescription,
     locale: "ko_KR",
     siteName: "고세훈 포트폴리오",
+    // 지원서·메신저에 링크가 붙을 때 미리보기가 빈 칸이면 클릭할 이유가 줄어든다. 히어로와 같은 화면.
+    images: [{ url: "/images/projects/reservation-dashboard.png", alt: "체험실 대기열 시스템의 직원 대시보드" }],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "고세훈 — 재활용하는 개발자",
     description: siteDescription,
   },
@@ -62,6 +64,13 @@ export default function RootLayout({
             그 세계관은 커밋 70fc6ae에서 폐기됐는데 주석만 남아 페이지마다 1.3KB씩
             나가고 있었다 — 소스를 열어본 사람에게 사이트가 자기를 실제와 다르게 설명하는 셈이다.
             지금 기준은 리포 루트의 DESIGN.md에 있다. 빌드 산출물이 아니라 문서로 둔다. */}
+        {/* 키보드 사용자가 첫 Tab에서 본문으로 건너뛴다. 접근성을 강점으로 내세우는 사이트의 최소 자격. */}
+        <a
+          href="#main"
+          className="label sr-only z-50 bg-background text-foreground focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:px-4 focus:py-2"
+        >
+          본문으로 건너뛰기
+        </a>
         <div className="relative z-10 flex min-h-full flex-1 flex-col">
           <SmoothScroll>{children}</SmoothScroll>
         </div>

@@ -98,7 +98,7 @@ export default function ProjectLedger() {
                     // 5장이 한 화면에 다 안 들어와도 eager로 받는다 — Lenis 스무스 스크롤이
                     // IntersectionObserver 판정을 흔들어 lazy면 계단식으로 뜨거나 안 뜬다.
                     loading="eager"
-                    className="w-full transition-transform duration-500 ease-out group-hover:scale-[1.02]"
+                    className="w-full transition-transform duration-300 ease-out group-hover:scale-[1.02]"
                   />
                 </Link>
                 <figcaption className="mt-3 text-[15px] text-pretty text-foreground-mute">

@@ -34,7 +34,7 @@ export default function ArrowLink({
     >
       {children}
       <svg
-        className="ml-[0.3em] size-[0.55em] shrink-0 translate-y-1 opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100 motion-reduce:transition-none"
+        className="ml-[0.3em] size-[0.55em] shrink-0 translate-y-1 opacity-0 transition-[opacity,translate] duration-200 ease-out group-hover:translate-y-0 group-hover:opacity-100 motion-reduce:transition-none"
         fill="none"
         viewBox="0 0 10 10"
         xmlns="http://www.w3.org/2000/svg"
