@@ -1,21 +1,15 @@
-import Hero from "@/components/Hero";
-import ConceptStrip from "@/components/ConceptStrip";
-import SkillsSection from "@/components/SkillsSection";
-import AIPractice from "@/components/AIPractice";
-import ProjectLedger from "@/components/ProjectLedger";
-import Footer from "@/components/Footer";
-import PrefetchDetailImages from "@/components/PrefetchDetailImages";
+import Timeline from "@/features/timeline/ui/Timeline";
+import TeamProjects from "@/features/projects/ui/TeamProjects";
+import AiPractice from "@/features/ai-practice/ui/AiPractice";
+import Profile from "@/features/profile/ui/Profile";
 
 export default function Home() {
   return (
     <main id="main">
-      <Hero />
-      <ConceptStrip />
-      <SkillsSection />
-      <AIPractice />
-      <ProjectLedger />
-      <Footer />
-      <PrefetchDetailImages />
+      <Timeline />
+      <TeamProjects />
+      <AiPractice />
+      <Profile />
     </main>
   );
 }

@@ -14,7 +14,7 @@ const nextConfig: NextConfig = {
     // imageSizes는 sizes prop이 있는(= 뷰포트보다 좁은) 이미지에만 쓰이고,
     // 전부 deviceSizes의 최솟값보다 작아야 한다.
     imageSizes: [256, 384],
-    deviceSizes: [640, 828, 1200],
+    deviceSizes: [640, 828, 1200, 1600],
   },
   turbopack: {
     root: path.resolve(__dirname),

@@ -8,30 +8,22 @@
     "start": "next start",
     "lint": "eslint",
     "images": "node scripts/generate-image-variants.mjs",
-    "fonts": "node scripts/trim-font-css.mjs",
     "check:fonts": "node scripts/check-font-coverage.mjs",
-    "predev": "npm run fonts",
-    "prebuild": "npm run images && npm run fonts"
+    "prebuild": "npm run images",
+    "predev": "npm run images"
   },
   "dependencies": {
-    "clsx": "^2.1.1",
-    "framer-motion": "^12.42.2",
-    "lenis": "^1.3.25",
     "next": "16.2.10",
-    "pretendard": "^1.3.9",
     "react": "19.2.4",
-    "react-dom": "19.2.4",
-    "tailwind-merge": "^3.6.0"
+    "react-dom": "19.2.4"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.2.10",
     "sharp": "^0.35.3",
-    "tailwindcss": "^4",
     "typescript": "^5"
   }
 }

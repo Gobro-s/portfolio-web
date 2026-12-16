@@ -1,0 +1,10 @@
+.list { list-style: none; }
+.row { display: grid; gap: 2px; padding: 10px 0; }
+.row:first-child { padding-top: 2px; }
+.row + .row { border-top: 1px solid color-mix(in srgb, var(--ink) 18%, #fff); }
+.head { display: flex; gap: 12px; align-items: baseline; font-variant-numeric: tabular-nums; }
+.ver { font-weight: 800; min-width: 50px; }
+.title { font-size: 18px; line-height: 1.45; }
+.body { max-width: 46em; }
+.pending { font-weight: 800; }
+@media (min-width: 720px) { .row { grid-template-columns: 180px 1fr; gap: 16px; } }

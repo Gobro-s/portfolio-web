@@ -16,7 +16,7 @@ import path from "node:path";
 
 // next.config.ts의 images.imageSizes + deviceSizes와 반드시 같은 목록이어야 한다.
 // 목록에 없는 너비를 next/image가 요청하면 로더가 존재하지 않는 파일을 가리키게 된다.
-const WIDTHS = [256, 384, 640, 828, 1200];
+const WIDTHS = [256, 384, 640, 828, 1200, 1600];
 
 const SOURCE_DIR = "public/images/projects";
 const OUTPUT_DIR = "public/images/projects/r";
