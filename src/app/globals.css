@@ -4,7 +4,7 @@
 }
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { background: #fff; color: var(--ink); -webkit-text-size-adjust: 100%; scroll-padding-top: 12px; }
-body { max-width: 1680px; margin-inline: auto; font: 500 17px/1.6 var(--font-body), sans-serif; word-break: keep-all; overflow-wrap: break-word; overflow-x: clip; }
+body { max-width: 1680px; margin-inline: auto; font: 500 17px/1.7 var(--font-body), sans-serif; word-break: keep-all; overflow-wrap: break-word; overflow-x: clip; }
 h1, h2, h3 { font-weight: 800; letter-spacing: -0.03em; text-wrap: balance; }
 p, li, dt, dd, td, figcaption { text-wrap: pretty; }
 img { display: block; max-width: 100%; }

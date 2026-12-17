@@ -1,4 +1,4 @@
-.section { display: grid; gap: 12px 40px; margin: 34px var(--pad) 0; padding-top: 26px; border-top: 1px solid var(--ink); }
+.section { display: grid; gap: 12px 40px; margin: 72px var(--pad) 0; padding-top: 36px; border-top: 1px solid var(--ink); }
 .section h2 { font-size: 25px; line-height: 1.35; }
 .rules { list-style: none; }
 .more summary { margin-top: 10px; cursor: pointer; font-weight: 800; text-decoration: underline; text-underline-offset: 0.2em; list-style: none; }
@@ -6,6 +6,6 @@
 .more dl { display: grid; gap: 16px 36px; margin-top: 16px; }
 .more dt { font-weight: 800; }
 @media (min-width: 900px) {
-  .section { grid-template-columns: 310px 1fr; gap: 20px; }
+  .section { grid-template-columns: 310px 1fr; gap: 32px; }
   .more dl { grid-template-columns: 1fr 1fr; }
 }

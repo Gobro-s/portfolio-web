@@ -1,18 +1,18 @@
-.section { padding: 10px var(--pad) 0; }
-.heading { font-size: clamp(30px, 3.2vw, 44px); line-height: 1.2; margin-bottom: 18px; }
+.section { padding: 24px var(--pad) 0; }
+.heading { font-size: clamp(30px, 3.2vw, 44px); line-height: 1.2; margin-bottom: 32px; }
 .head { display: grid; gap: 10px; }
-.legend { display: flex; flex-wrap: wrap; gap: 2px 20px; font-size: 16px; line-height: 1.4; align-items: end; padding-bottom: 8px; }
+.legend { display: flex; flex-wrap: wrap; gap: 2px 20px; font-size: 16px; line-height: 1.4; align-items: end; padding-bottom: 12px; }
 .legend span { display: inline-flex; align-items: center; gap: 8px; }
 .keyBar { width: 30px; height: 14px; background: var(--ink); opacity: 0.28; }
 .keyMark { width: 8px; height: 22px; background: var(--ink); }
 .months { position: relative; height: 32px; font-weight: 800; }
 .months span { position: absolute; bottom: 0; border-left: 1px solid var(--ink); padding: 0 0 6px 7px; white-space: nowrap; }
 .rows { list-style: none; }
-.row { display: grid; gap: 10px; padding: 14px 0; border-top: 1px solid var(--ink); }
+.row { display: grid; gap: 14px; padding: 26px 0; border-top: 1px solid var(--ink); }
 .row:last-child { border-bottom: 1px solid var(--ink); }
-.name { display: grid; grid-template-columns: 118px 1fr; gap: 16px; align-items: center; text-decoration: none; line-height: 1.45; }
+.name { display: grid; grid-template-columns: 118px 1fr; gap: 20px; align-items: center; text-decoration: none; line-height: 1.5; }
 .name img { width: 118px; height: 84px; object-fit: cover; object-position: top; }
-.name b { display: block; font-size: 21px; font-weight: 800; letter-spacing: -0.03em; }
+.name b { display: block; margin-bottom: 4px; font-size: 21px; font-weight: 800; letter-spacing: -0.03em; }
 .name:hover b { text-decoration: underline; text-underline-offset: 0.18em; }
 .track { min-width: 0; }
 .lane { position: relative; height: 44px; }
@@ -22,13 +22,13 @@
 .mark { position: absolute; left: var(--xn); top: 0; width: 17px; height: 44px; margin-left: -8px; border: 0; background: none; cursor: pointer; }
 .mark::before { content: ""; position: absolute; left: 4px; top: 6px; width: 9px; height: 32px; background: var(--ink); box-shadow: 0 0 0 2px #fff; transition: top 0.18s ease-out, height 0.18s ease-out; }
 .mark[aria-pressed="true"]::before { top: 0; height: 44px; }
-.note { position: relative; line-height: 1.5; min-height: 1.5em; }
+.note { position: relative; margin-top: 6px; line-height: 1.5; min-height: 1.5em; }
 .note b, .note strong { font-weight: 800; }
 .note time { font-variant-numeric: tabular-nums; }
 .note span { display: block; }
 @media (min-width: 900px) {
-  .head, .row { grid-template-columns: 310px 1fr; gap: 20px; }
-  .row { align-items: center; padding: 12px 0; }
+  .head, .row { grid-template-columns: 310px 1fr; gap: 32px; }
+  .row { align-items: center; padding: 26px 0; }
   .mark { left: var(--x); }
   .note { padding-left: var(--from); }
   .note > * { background: #fff; }

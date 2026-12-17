@@ -1,8 +1,8 @@
-.section { padding: 34px var(--pad) 0; }
-.section h2 { font-size: 25px; margin-bottom: 14px; }
-.section ul { list-style: none; display: grid; gap: 18px 36px; }
-.section a { display: grid; grid-template-columns: 104px 1fr; gap: 16px; align-items: center; text-decoration: none; line-height: 1.5; }
+.section { padding: 72px var(--pad) 0; }
+.section h2 { font-size: 25px; margin-bottom: 24px; }
+.section ul { list-style: none; display: grid; gap: 28px 48px; }
+.section a { display: grid; grid-template-columns: 104px 1fr; gap: 20px; align-items: center; text-decoration: none; line-height: 1.55; }
 .section img { width: 104px; height: 104px; object-fit: cover; object-position: top; }
-.section b { display: block; font-size: 20px; }
+.section b { display: block; font-size: 20px; margin-bottom: 4px; }
 .section a:hover b { text-decoration: underline; text-underline-offset: 0.18em; }
 @media (min-width: 900px) { .section ul { grid-template-columns: repeat(3, 1fr); } }
