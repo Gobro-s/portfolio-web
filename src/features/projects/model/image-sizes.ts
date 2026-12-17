@@ -26,7 +26,6 @@ const sizes: Record<string, [number, number]> = {
   "open-the-door-member.png": [1853, 975],
   "open-the-door-popular.png": [409, 882],
   "open-the-door-search.png": [918, 972],
-  "raim-calendar.png": [1878, 906],
   "raim-education.png": [460, 878],
   "reservation-checkin.png": [1280, 800],
   "reservation-dashboard.png": [1600, 1000],
