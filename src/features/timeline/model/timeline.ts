@@ -11,7 +11,8 @@ const spans: Record<string, { start: string; end?: string; color: string }> = {
   "work-helper": { start: "2026.11.01", color: "#1769ff" },
   "robotics-reservation": { start: "2026.05.29", end: "2026.09.30", color: "#8a5cf6" },
   snowglobe: { start: "2026.10.08", color: "#00a3a3" },
-  raim: { start: "2026.06.05", color: "#e0307a" },
+  // ponytail: 끝난 날은 본인 "일주일 썼나" 기준 어림(마지막 수정 06.16 + 일주일)
+  raim: { start: "2026.06.05", end: "2026.06.23", color: "#e0307a" },
 };
 
 const day = (d: string) => Date.parse(d.replaceAll(".", "-")) / 86_400_000;
