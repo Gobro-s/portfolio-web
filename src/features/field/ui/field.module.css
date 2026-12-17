@@ -1,15 +1,19 @@
 .header { padding: 28px var(--pad) 40px; }
 .title { font-size: clamp(32px, 3.4vw, 48px); line-height: 1.2;    text-wrap: balance; }
-.lead { margin-top: 18px; font-size: clamp(20px, 1.6vw, 23px); font-weight: 800; line-height: 1.45; letter-spacing: -0.02em; max-width: 32em; }
-.note { margin-top: 22px; max-width: 42em; }
+.lead { margin-top: 14px; max-width: 46em; }
+.note { margin-top: 8px; max-width: 46em; }
 .list { list-style: none; padding: 0 var(--pad) 10px; }
-.list li { display: grid; gap: 18px; padding: 26px 0; border-top: 1px solid var(--ink); }
-.list h2 { font-size: 23px;  letter-spacing: -0.03em; margin-bottom: 10px; text-wrap: balance; }
-.body { display: grid; gap: 12px; max-width: 46em; }
-.summary { font-size: 20px; font-weight: 800; letter-spacing: -0.02em; }
+.list li { display: grid; gap: 8px; padding: 18px 0; border-top: 1px solid var(--ink); }
+.list h2 { font-size: 21px; line-height: 1.3; letter-spacing: -0.03em; margin-bottom: 4px; text-wrap: balance; }
+.body { display: grid; gap: 4px; max-width: 46em; }
+.summary { font-weight: 700; }
 .scope { font-size: 16px; }
+.more summary { width: fit-content; margin-top: 6px; cursor: pointer; font-weight: 800; text-decoration: underline; text-underline-offset: 0.2em; list-style: none; }
+.more summary::-webkit-details-marker { display: none; }
+.more[open] summary { margin-bottom: 8px; }
+.more p + p { margin-top: 8px; }
 .bridge { margin: 0 var(--pad); padding: 26px 0 40px; border-top: 1px solid var(--ink); }
-.bridge h2 { font-size: 25px;  letter-spacing: -0.04em; text-wrap: balance; }
+.bridge h2 { font-size: 25px; line-height: 1.3; letter-spacing: -0.04em; text-wrap: balance; }
 .bridge p { margin-top: 8px; max-width: 46em; }
 .bridge ul { list-style: none; display: flex; flex-wrap: wrap; gap: 12px 40px; margin-top: 12px; font-size: 19px; font-weight: 800; }
-@media (min-width: 900px) { .list li { grid-template-columns: 4fr 8fr; gap: 48px; } }
+@media (min-width: 900px) { .list li { grid-template-columns: 310px 1fr; gap: 20px; } }

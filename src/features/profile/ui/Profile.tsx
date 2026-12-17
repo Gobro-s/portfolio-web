@@ -18,10 +18,14 @@ export default function Profile() {
           <p>{profile.certifications.join(", ")}</p>
         </div>
         <div>
-          <h3>기술을 쓴 곳</h3>
-          <dl className={s.rows}>
-            {profile.skills.map((k) => <div key={k.name}><dt>{k.name}</dt><dd>{k.usedIn.join(", ")}</dd></div>)}
-          </dl>
+          <h3>기술</h3>
+          <p>{profile.skills.map((k) => k.name).join(", ")}</p>
+          <details className={s.more}>
+            <summary>어디에 썼는지</summary>
+            <dl className={s.rows}>
+              {profile.skills.map((k) => <div key={k.name}><dt>{k.name}</dt><dd>{k.usedIn.join(", ")}</dd></div>)}
+            </dl>
+          </details>
           <h3>쓰는 도구</h3>
           <p>{[...profile.aiTools, ...profile.tools].join(", ")}</p>
         </div>

@@ -16,13 +16,15 @@ export default function FieldWork() {
           <li key={item.name}>
             <div>
               <h2>{item.name}</h2>
-              <p>{item.partner}</p>
-              <p>{item.period}</p>
+              <p>{item.partner} · {item.period}</p>
             </div>
             <div className={s.body}>
               <p className={s.summary}>{item.summary}</p>
-              {item.body.map((l) => <p key={l}>{l}</p>)}
               <p className={s.scope}>{item.scope}</p>
+              <details className={s.more}>
+                <summary>자세히</summary>
+                {item.body.map((l) => <p key={l}>{l}</p>)}
+              </details>
             </div>
           </li>
         ))}

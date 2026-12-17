@@ -6,6 +6,9 @@
 .cols ul { list-style: none; }
 .rows > div { display: grid; grid-template-columns: 2fr 3fr; gap: 14px; padding: 3px 0; line-height: 1.5; }
 .rows dt { font-weight: 700; }
+.more summary { width: fit-content; margin-top: 4px; cursor: pointer; font-weight: 800; text-decoration: underline; text-underline-offset: 0.2em; list-style: none; }
+.more summary::-webkit-details-marker { display: none; }
+.more[open] summary { margin-bottom: 6px; }
 @media (min-width: 900px) {
   .section { grid-template-columns: 310px 1fr; gap: 20px; }
   .cols { grid-template-columns: 1fr 1fr; }

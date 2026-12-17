@@ -16,13 +16,13 @@
 .name:hover b { text-decoration: underline; text-underline-offset: 0.18em; }
 .track { min-width: 0; }
 .lane { position: relative; height: 44px; }
-.grid { position: absolute; top: -14px; bottom: -63px; width: 1px; background: var(--ink); opacity: 0.1; pointer-events: none; }
+.grid { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--ink); opacity: 0.1; pointer-events: none; }
 .bar { position: absolute; top: 11px; height: 22px; background: var(--c); }
 /* 눌리는 자리는 보이는 표시보다 넓다 */
 .mark { position: absolute; left: var(--xn); top: 0; width: 17px; height: 44px; margin-left: -8px; border: 0; background: none; cursor: pointer; }
 .mark::before { content: ""; position: absolute; left: 4px; top: 6px; width: 9px; height: 32px; background: var(--ink); box-shadow: 0 0 0 2px #fff; transition: top 0.18s ease-out, height 0.18s ease-out; }
 .mark[aria-pressed="true"]::before { top: 0; height: 44px; }
-.note { position: relative; line-height: 1.5; min-height: 4.5em; }
+.note { position: relative; line-height: 1.5; min-height: 1.5em; }
 .note b, .note strong { font-weight: 800; }
 .note time { font-variant-numeric: tabular-nums; }
 .note span { display: block; }
@@ -30,9 +30,8 @@
   .head, .row { grid-template-columns: 310px 1fr; gap: 20px; }
   .row { align-items: center; padding: 12px 0; }
   .mark { left: var(--x); }
-  .note { padding-left: var(--from); min-height: 3em; }
+  .note { padding-left: var(--from); }
   .note > * { background: #fff; }
   .right { padding-left: 0; text-align: right; }
 }
-@media (max-width: 899px) { .grid { bottom: 0; } }
 @media (prefers-reduced-motion: reduce) { .mark::before { transition: none; } }
