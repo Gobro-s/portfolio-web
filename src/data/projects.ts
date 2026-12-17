@@ -1054,17 +1054,6 @@ export const fieldWork = tidyAll({
       scope: "분장사무 ⑦ 교육·문화행사 운영지원",
     },
     {
-      name: "전시 체험실 리모델링",
-      partner: "과학관 내부, 협력사",
-      period: "2026.12 말까지 진행 중",
-      inProgress: true,
-      summary: "체험 전시실 리모델링 업무를 진행하고 있습니다.",
-      body: [
-        "체험실을 매일 운영해 본 사람으로서 현장에서 실제로 막히는 지점을 반영하고 있습니다.",
-      ],
-      scope: "분장사무 ⑦ 교육·문화행사 운영지원",
-    },
-    {
       name: "신규 협업기업 발굴 지원",
       partner: "라임 PLAY 기업협업 체험교육",
       period: "2026",
